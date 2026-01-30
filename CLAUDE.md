@@ -91,3 +91,14 @@ Located at `/claude/github/project-command-center/` - contributes to its own tas
 | [LANGUAGES.md](docs/LANGUAGES.md) | Programming language selection guide |
 | [DATABASE.md](docs/DATABASE.md) | Database selection guide |
 
+
+---
+
+## Task Tracking
+
+**IMPORTANT:** Always use the TaskCreate/TaskUpdate tools for any multi-step implementation work. This provides visual progress tracking with checkboxes.
+
+- **Before starting work:** Create tasks using `TaskCreate` to break down the work into trackable items
+- **While working:** Update tasks with `TaskUpdate` - mark as `in_progress` when starting, `completed` when done
+- This helps track progress and ensures nothing is forgotten
+
