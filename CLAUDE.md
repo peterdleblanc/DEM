@@ -102,3 +102,21 @@ Located at `/claude/github/project-command-center/` - contributes to its own tas
 - **While working:** Update tasks with `TaskUpdate` - mark as `in_progress` when starting, `completed` when done
 - This helps track progress and ensures nothing is forgotten
 
+
+## Coding Discipline
+
+@.claude/CODING_DISCIPLINE.md
+
+Four rules — think before coding, simplicity first, surgical changes,
+goal-driven execution. Identical across every project, so
+`bootstrap.sh --sync-tooling` refreshes it. Edit it upstream in
+`/github/ClaudeTemplate`, not here.
+
+## Using the Toolset
+
+@.claude/TOOLSET.md
+
+How to use PCC and ProjectAssessment from a session — claim a port rather than
+picking one, check decisions before re-arguing them, and load the
+`cmux-orchestrate` skill before spawning agent panes. Fleet-identical and
+refreshed by `--sync-tooling`; edit it upstream in `/github/ClaudeTemplate`.
